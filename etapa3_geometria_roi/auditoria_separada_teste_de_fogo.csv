@@ -1,0 +1,6 @@
+imagem,angulo,real_cena,prev_cena,real_fila,prev_fila,erro_abs_cena,vies_cena,erro_abs_fila,vies_fila
+frame_0016,angulo_1,7,7,4,4,0,0,0,0
+frame_0035,angulo_1,7,4,3,2,3,-3,1,-1
+frame_0096,angulo_1,6,4,4,3,2,-2,1,-1
+frame_0240,angulo_2,6,4,5,4,2,-2,1,-1
+frame_0299,angulo_2,2,2,2,2,0,0,0,0

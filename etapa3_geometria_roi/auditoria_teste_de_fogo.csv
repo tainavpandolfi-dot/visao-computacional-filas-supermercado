@@ -1,0 +1,6 @@
+imagem,angulo,real_fila,previsto_fila,erro_absoluto,vies_erro
+frame_0016,angulo_1,4,4,0,0
+frame_0035,angulo_1,3,2,1,-1
+frame_0096,angulo_1,4,3,1,-1
+frame_0240,angulo_2,5,4,1,-1
+frame_0299,angulo_2,2,2,0,0
