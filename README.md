@@ -21,7 +21,7 @@ O sistema transforma matrizes de pixels brutas de câmeras CFTV em indicadores o
 ```text
 VisaoComp/
 ├── etapa1_preprocessamento/
-│   └── parte1.py                         # Ingestão via Roboflow API e condicionamento fotométrico/espacial
+│   └── processar_dataset.py              # Ingestão via Roboflow API e condicionamento fotométrico/espacial
 ├── etapa2_deteccao_yolo/
 │   ├── parte2.ipynb                      # Treinamento comparativo, validação e extração de coordenadas
 │   ├── resultados_modelo_otimizado/      # Hiperparâmetros (args.yaml), métricas (results.csv) e curvas
@@ -90,10 +90,10 @@ VisaoComp/
    ```
 
 3. **Execute o pipeline de pré-processamento (Etapa 1):**
-   - Insira sua chave da API do Roboflow na variável `ROBOFLOW_API_KEY` em `etapa1_preprocessamento/parte1.py`.
+   - Insira sua chave da API do Roboflow na variável `ROBOFLOW_API_KEY` em `etapa1_preprocessamento/processar_dataset.py`.
    - Rode o script em um diretório sem caracteres acentuados no caminho:
      ```bash
-     python etapa1_preprocessamento/parte1.py
+     python etapa1_preprocessamento/processar_dataset.py
      ```
    - Os diretórios `dataset_raw/` e `dataset_preprocessed/` (960 imagens e rótulos sincronizados) serão gerados automaticamente na raiz do projeto.
 
