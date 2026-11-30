@@ -104,7 +104,7 @@ VisaoComp/
 
 - **Arquitetura Base:** **YOLO11n** (`yolo11n.pt`, biblioteca *Ultralytics*), inicializada com pesos pré-treinados no dataset MS COCO e ajustada via *Transfer Learning* (*Fine-Tuning*) sobre as 765 imagens pré-processadas de treino e 195 de validação do dataset `cf_4cam_verano_con_pies`.
 - **Configuração do Treinamento Final (`modelo_otimizado`):** 100 épocas com *Early Stopping* (`patience=20`), resolução `imgsz=640` e `batch=16` (alcançando `mAP50 = 96,1%` e `F1-Score = 0,93`).
-- **Download do Checkpoint Treinado (`best.pt`):** [Acessar checkpoint do modelo otimizado (YOLO11n)](COLE_AQUI_O_LINK_DO_BEST_PT)
+- **Download do Checkpoint Treinado (`best.pt`):** [Acessar checkpoint do modelo otimizado (YOLO11n)][(COLE_AQUI_O_LINK_DO_BEST_PT)](https://github.com/tainavpandolfi-dot/visao-computacional-filas-supermercado/releases/download/v1.0/best.pt)
 - **Como carregar o modelo para inferência:**
   ```python
   from ultralytics import YOLO
