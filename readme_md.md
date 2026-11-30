@@ -99,3 +99,15 @@ VisaoComp/
 
 4. **Execute os notebooks das Etapas 2 e 3:**
    - Abra `etapa2_deteccao_yolo/parte2.ipynb` e `etapa3_geometria_roi/parte3.ipynb` no Jupyter Notebook, VS Code ou Google Colab para reproduzir o treinamento, a extração de coordenadas e a auditoria das ROIs.
+
+   ## Rede Neural Utilizada e Link para os Checkpoints (`best.pt`)
+
+- **Arquitetura Base:** **YOLO11n** (`yolo11n.pt`, biblioteca *Ultralytics*), inicializada com pesos pré-treinados no dataset MS COCO e ajustada via *Transfer Learning* (*Fine-Tuning*) sobre as 765 imagens pré-processadas de treino e 195 de validação do dataset `cf_4cam_verano_con_pies`.
+- **Configuração do Treinamento Final (`modelo_otimizado`):** 100 épocas com *Early Stopping* (`patience=20`), resolução `imgsz=640` e `batch=16` (alcançando `mAP50 = 96,1%` e `F1-Score = 0,93`).
+- **Download do Checkpoint Treinado (`best.pt`):** [Acessar checkpoint do modelo otimizado (YOLO11n)](COLE_AQUI_O_LINK_DO_BEST_PT)
+- **Como carregar o modelo para inferência:**
+  ```python
+  from ultralytics import YOLO
+
+  model = YOLO("best.pt")
+  results = model.predict(source="caminho/das/imagens", imgsz=640, conf=0.25)
